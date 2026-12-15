@@ -6,10 +6,6 @@ Users can browse records in stock, search the catalog, maintain a wishlist and c
 
 ![Homepage with record search and weekly picks](docs/screenshots/homepage.png)
 
-Originally built as an exam project in DAT130 at University of Stavanger.
-
-> **Work in progress:** A TypeScript rewrite (Next.js, React, PostgreSQL, Drizzle ORM) is under development. This repository contains the original Flask/MySQL/JavaScript version.
-
 ## How To Run
 
 Terminal commands are shown below the list.
